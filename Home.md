@@ -1,1 +1,1 @@
-* [Privacy Policy](example.com)
+* [Privacy Policy](https://github.com/RashibK/RateMyShow/wiki/Privacy-Policy)
